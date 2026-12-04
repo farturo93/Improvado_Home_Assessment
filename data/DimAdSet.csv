@@ -1,0 +1,33 @@
+AdSetKey,AdSet,Campaign,DataSource,Channel
+1,C1 Prospecting,Business-focused zero tolerance architecture,Amazon Ad Server (Sizmek),Programmatic
+2,C1 Retargeting,Business-focused zero tolerance architecture,Amazon Ad Server (Sizmek),Programmatic
+3,C2 Prospecting,Persistent 24/7 attitude,Amazon Ad Server (Sizmek),Programmatic
+4,C2 Retargeting,Persistent 24/7 attitude,Amazon Ad Server (Sizmek),Programmatic
+5,C3 Prospecting,Integrated dedicated contingency,StackAdapt,Programmatic
+6,C3 Retargeting,Integrated dedicated contingency,StackAdapt,Programmatic
+7,C4 Prospecting,Profound intangible policy,StackAdapt,Programmatic
+8,C4 Retargeting,Profound intangible policy,StackAdapt,Programmatic
+9,C5 Prospecting,Centralized modular throughput,Google Display & Video 360,Programmatic
+10,C5 Retargeting,Centralized modular throughput,Google Display & Video 360,Programmatic
+11,C6 Prospecting,Automated uniform software,Google Display & Video 360,Programmatic
+12,C6 Retargeting,Automated uniform software,Google Display & Video 360,Programmatic
+13,C7 Prospecting,Cross-platform static hierarchy,Google Search Ads 360,Paid Search
+14,C7 Retargeting,Cross-platform static hierarchy,Google Search Ads 360,Paid Search
+15,C8 Prospecting,Networked value-added time-frame,Google Search Ads 360,Paid Search
+16,C8 Retargeting,Networked value-added time-frame,Google Search Ads 360,Paid Search
+17,C9 Prospecting,Optimized multi-tasking moratorium,Bing Ads (Microsoft Advertising),Paid Search
+18,C9 Retargeting,Optimized multi-tasking moratorium,Bing Ads (Microsoft Advertising),Paid Search
+19,C10 Prospecting,Streamlined hybrid synergy,Bing Ads (Microsoft Advertising),Paid Search
+20,C10 Retargeting,Streamlined hybrid synergy,Bing Ads (Microsoft Advertising),Paid Search
+21,C11 Prospecting,Reactive heuristic frame,LinkedIn Ads,Paid Social
+22,C11 Retargeting,Reactive heuristic frame,LinkedIn Ads,Paid Social
+23,C12 Prospecting,Enhanced fifth-generation paradigm,LinkedIn Ads,Paid Social
+24,C12 Retargeting,Enhanced fifth-generation paradigm,LinkedIn Ads,Paid Social
+25,C13 Prospecting,Open-source mobile standardization,Facebook,Paid Social
+26,C13 Retargeting,Open-source mobile standardization,Facebook,Paid Social
+27,C14 Prospecting,Vision-oriented bifurcated workforce,Facebook,Paid Social
+28,C14 Retargeting,Vision-oriented bifurcated workforce,Facebook,Paid Social
+29,C15 Prospecting,Balanced attitude-oriented model,Google Analytics (Organic),Organic
+30,C15 Retargeting,Balanced attitude-oriented model,Google Analytics (Organic),Organic
+31,C16 Prospecting,Realigned scalable contingency,Google Analytics (Organic),Organic
+32,C16 Retargeting,Realigned scalable contingency,Google Analytics (Organic),Organic
